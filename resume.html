@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Somala Syam Kumar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --text-main: #1f2937;
+            --text-light: #4b5563;
+            --bg-body: #f3f4f6;
+            --bg-paper: #ffffff;
+            --border-color: #e5e7eb;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .resume-container {
+            max-width: 21cm; /* A4 width */
+            margin: 0 auto;
+            background: var(--bg-paper);
+            padding: 2.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .tagline {
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            font-size: 0.875rem;
+        }
+
+        .contact-info a {
+            color: var(--text-main);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .contact-info a:hover {
+            color: var(--primary);
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--primary);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .section-content p {
+            margin-bottom: 1rem;
+        }
+
+        /* Experience & Education Item */
+        .item {
+            margin-bottom: 1.25rem;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.25rem;
+        }
+
+        .item-title {
+            font-weight: 600;
+            font-size: 1.125rem;
+        }
+
+        .item-subtitle {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .item-date {
+            font-size: 0.875rem;
+            color: var(--text-light);
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        ul {
+            padding-left: 1.25rem;
+            color: var(--text-main);
+        }
+
+        ul li {
+            margin-bottom: 0.25rem;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .skill-group strong {
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        /* Projects */
+        .project-tags {
+            font-size: 0.875rem;
+            color: var(--primary);
+            font-weight: 500;
+            margin-top: 0.25rem;
+        }
+
+        .certifications-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5rem 1rem;
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .certifications-list li::before {
+            content: "•";
+            color: var(--primary);
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+        .certifications-list li {
+            padding-left: 1em;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                border-radius: 0;
+                padding: 0;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <!-- Header -->
+        <header>
+            <h1>Somala Syam Kumar</h1>
+            <div class="tagline">Electronics & Communication Engineer | Embedded Systems Specialist</div>
+            <div class="contact-info">
+                <a href="mailto:somalasyamkumar123@gmail.com">📧 somalasyamkumar123@gmail.com</a>
+                <a href="tel:+918121178242">📞 +91 8121178242</a>
+                <a href="https://github.com/somalasyamkumar123-collab/Portfolio" target="_blank">🔗 GitHub Repository</a>
+            </div>
+        </header>
+
+        <!-- Summary -->
+        <section>
+            <h2>Professional Summary</h2>
+            <div class="section-content">
+                <p>
+                    Passionate Electronics and Communication Engineer currently pursuing B.Tech at Lovely Professional University.
+                    Strong foundation in embedded systems, networking, and VLSI design. Thrives on solving complex technical challenges, 
+                    with practical experience spanning from industrial training in electronics to advanced networking coursework. 
+                    Adapts seamlessly to bridge the gap between hardware and software.
+                </p>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section>
+            <h2>Technical Arsenal</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <strong>Languages & Web:</strong>
+                    C, C++, Java, Python, Verilog, HTML
+                </div>
+                <div class="skill-group">
+                    <strong>Tools & Platforms:</strong>
+                    MATLAB, Keil uVision, Proteus, Arduino IDE, Cadence, Vivado, Cisco Packet Tracer, GNS3, Wireshark, Linux
+                </div>
+                <div class="skill-group">
+                    <strong>Core Competencies:</strong>
+                    TCP/IP & OSPF, Embedded Systems, DBMS, SDN, VLSI Design
+                </div>
+                <div class="skill-group">
+                    <strong>Soft Skills:</strong>
+                    Team Player, Problem-Solving, Project Management, Adaptability
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section>
+            <h2>Professional Experience</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Networking Intern</span>
+                    <span class="item-date">Jun '25 – Jul '25</span>
+                </div>
+                <div class="item-subtitle">Center For Professional Enhancement</div>
+                <ul>
+                    <li>Engaged in "NextGen Networking," focusing on high-speed enterprise-scale computer networks.</li>
+                    <li>Configured and optimized core routing protocols including <strong>BGP, OSPF, and MPLS</strong> across diverse topologies.</li>
+                    <li>Implemented <strong>VLAN-based network segmentation</strong> to enhance security and streamline data flow management.</li>
+                    <li>Explored advanced <strong>Software-Defined Networking (SDN)</strong> concepts to automate network provisioning and control.</li>
+                    <li>Utilized industry-standard tools like <strong>Wireshark</strong> to analyze packet traffic and troubleshoot latency bottlenecks.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Industrial Trainee</span>
+                    <span class="item-date">Dec '23 – Jun '24</span>
+                </div>
+                <div class="item-subtitle">Resolute TM Skyquad Electronics & Appliances Pvt. Ltd.</div>
+                <ul>
+                    <li>Completed intensive 6-month industrial training gaining hands-on experience in applied electronics and consumer appliance hardware.</li>
+                    <li>Assisted in the assembly and testing of complex printed circuit boards (PCBs), ensuring high-quality standards.</li>
+                    <li>Developed and debugged microcontroller-based programs for automated testing cycles, improving efficiency by 15%.</li>
+                    <li>Collaborated with the engineering team to troubleshoot hardware faults in real-time production environments.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Academic Journey -->
+        <section>
+            <h2>Academic Journey</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">B.Tech in Electronics & Communication</span>
+                    <span class="item-date">2024 – Present</span>
+                </div>
+                <div class="item-subtitle">Lovely Professional University, Punjab</div>
+                <ul><li>Specializing in advanced communication systems and network design.</li></ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Diploma in ECE</span>
+                    <span class="item-date">2021 – 2024</span>
+                </div>
+                <div class="item-subtitle">Geethanjali Institute of Science and Tech</div>
+                <ul><li>Graduated with a distinction score of <strong>82.79%</strong>.</li></ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Matriculation</span>
+                    <span class="item-date">2020 – 2021</span>
+                </div>
+                <div class="item-subtitle">Kendriya Vidyalaya, AP</div>
+                <ul><li>Achieved a cumulative score of <strong>72.2%</strong>.</li></ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <h2>Featured Projects</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Railway Gate Controller</span>
+                </div>
+                <p>Automated gate system using sensors and microcontrollers to enhance safety at crossings. Integrated IR/LDR sensors for real-time train detection.</p>
+                <div class="project-tags">Tags: Embedded C, Sensors, Microcontrollers</div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Smart Pen (8051)</span>
+                </div>
+                <p>Digitally captures handwritten text using an 8051 microcontroller for real-time data storage and transfer.</p>
+                <div class="project-tags">Tags: 8051, Serial RAM, Communication</div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Traffic Light Controller</span>
+                </div>
+                <p>Automatic system designed and implemented using Vivado and VLSI methodologies for smart traffic management.</p>
+                <div class="project-tags">Tags: Vivado, VLSI, Verilog</div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section>
+            <h2>Certifications</h2>
+            <ul class="certifications-list">
+                <li><strong>Advanced Next Gen Computer Networks</strong> – LPU</li>
+                <li><strong>Gen AI NASSCOM</strong> – Certified Professional</li>
+                <li><strong>Digital VLSI</strong> – Specialized Certification</li>
+                <li><strong>DBMS Certification</strong> – Database Management Systems</li>
+                <li><strong>Python for Engineers</strong> – Programming Certification</li>
+                <li><strong>Linux System Admin</strong> – Linux Foundation</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<title>Syam Kumar Resume</title>
+<style>
+    body { font-family: 'Calibri', 'Arial', sans-serif; padding: 20px; line-height: 1.5; color: #000; }
+    h1 { font-size: 24pt; text-align: center; color: #2F5496; margin-bottom: 5px; }
+    p.contact { text-align: center; font-size: 11pt; margin-top: 0; margin-bottom: 20px; }
+    h2 { font-size: 14pt; color: #2F5496; border-bottom: 1px solid #2F5496; padding-bottom: 2px; margin-top: 20px; margin-bottom: 10px; text-transform: uppercase; }
+    p { font-size: 11pt; margin: 5px 0; }
+    ul { margin-top: 5px; margin-bottom: 10px; font-size: 11pt; }
+    li { margin-bottom: 4px; }
+    .job-header { font-weight: bold; font-size: 12pt; display: flex; justify-content: space-between; }
+    .job-title { font-weight: bold; }
+    .job-date { float: right; font-weight: normal; font-style: italic; }
+    .company { font-style: italic; margin-bottom: 5px; }
+    .project-title { font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h1>Somala Syam Kumar</h1>
+<p class="contact">
+    somalasyamkumar123@gmail.com | +91 8121178242<br>
+    Electronics & Communication Engineer | Embedded Systems Specialist<br>
+    GitHub: github.com/somalasyamkumar123-collab/Portfolio
+</p>
+
+<h2>Professional Summary</h2>
+<p>Passionate Electronics and Communication Engineer currently pursuing B.Tech at Lovely Professional University. Strong foundation in embedded systems, networking, and VLSI design. Thrives on solving complex technical challenges, with practical experience spanning from industrial training in electronics to advanced networking coursework. Adapts seamlessly to bridge the gap between hardware and software.</p>
+
+<h2>Technical Arsenal</h2>
+<ul>
+    <li><strong>Languages:</strong> C, C++, Java, Python, Verilog, HTML</li>
+    <li><strong>Tools & Platforms:</strong> MATLAB, Keil uVision, Proteus, Arduino IDE, Cadence, Vivado, Cisco Packet Tracer, GNS3, Wireshark, Linux</li>
+    <li><strong>Core Competencies:</strong> TCP/IP & OSPF, Embedded Systems, DBMS, SDN, VLSI Design</li>
+    <li><strong>Soft Skills:</strong> Team Player, Problem-Solving, Project Management, Adaptability</li>
+</ul>
+
+<h2>Professional Experience</h2>
+
+<div style="margin-bottom: 15px;">
+    <b>Networking Intern</b> <span class="job-date">Jun 2025 &ndash; Jul 2025</span><br>
+    <span class="company">Center For Professional Enhancement</span>
+    <ul>
+        <li>Engaged in "NextGen Networking," focusing on high-speed enterprise-scale computer networks.</li>
+        <li>Configured and optimized core routing protocols including <b>BGP, OSPF, and MPLS</b> across diverse topologies.</li>
+        <li>Implemented <b>VLAN-based network segmentation</b> to enhance security and streamline data flow management.</li>
+        <li>Explored advanced <b>Software-Defined Networking (SDN)</b> concepts to automate network provisioning and control.</li>
+        <li>Utilized industry-standard tools like <b>Wireshark</b> to analyze packet traffic and troubleshoot latency bottlenecks.</li>
+    </ul>
+</div>
+
+<div style="margin-bottom: 15px;">
+    <b>Industrial Trainee</b> <span class="job-date">Dec 2023 &ndash; Jun 2024</span><br>
+    <span class="company">Resolute TM Skyquad Electronics & Appliances Pvt. Ltd.</span>
+    <ul>
+        <li>Completed intensive 6-month industrial training gaining hands-on experience in applied electronics and consumer appliance hardware.</li>
+        <li>Assisted in the assembly and testing of complex printed circuit boards (PCBs), ensuring high-quality standards for electronic components.</li>
+        <li>Developed and debugged microcontroller-based programs for automated testing cycles, improving efficiency by 15%.</li>
+        <li>Collaborated with the engineering team to troubleshoot hardware faults and implement corrective measures in real-time production environments.</li>
+    </ul>
+</div>
+
+<h2>Academic Journey</h2>
+<ul>
+    <li><b>B.Tech in Electronics & Communication</b> &ndash; Lovely Professional University, Punjab (2024 &ndash; Present)</li>
+    <li><b>Diploma in ECE</b> &ndash; Geethanjali Institute of Science and Tech, 82.79% (2021 &ndash; 2024)</li>
+    <li><b>Matriculation</b> &ndash; Kendriya Vidyalaya, AP, 72.2% (2020 &ndash; 2021)</li>
+</ul>
+
+<h2>Featured Projects</h2>
+<ul>
+    <li><span class="project-title">Railway Gate Controller:</span> Automated gate system using sensors and microcontrollers to enhance safety at crossings. Integrated IR/LDR sensors for real-time train detection. <i>(Embedded C, Sensors, Microcontrollers)</i></li>
+    <li><span class="project-title">Smart Pen (8051):</span> Digitally captures handwritten text using an 8051 microcontroller for real-time data storage and transfer. <i>(8051, Serial RAM, Communication)</i></li>
+    <li><span class="project-title">Traffic Light Controller:</span> Automatic system designed and implemented using Vivado and VLSI methodologies for smart traffic management. <i>(Vivado, VLSI, Verilog)</i></li>
+</ul>
+
+<h2>Certifications</h2>
+<ul>
+    <li><b>Advanced Next Gen Computer Networks</b> &ndash; Lovely Professional University</li>
+    <li><b>Gen AI NASSCOM</b> &ndash; Certified Professional</li>
+    <li><b>Digital VLSI</b> &ndash; Specialized Certification</li>
+    <li><b>DBMS Certification</b> &ndash; Database Management Systems</li>
+    <li><b>Python for Engineers</b> &ndash; Programming Certification</li>
+    <li><b>Linux System Admin</b> &ndash; Linux Foundation / Peer Certified</li>
+</ul>
+
+</body>
+</html>
